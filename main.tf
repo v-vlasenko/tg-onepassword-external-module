@@ -1,8 +1,8 @@
 terraform {
   required_providers {
     onepassword = {
-      source  = "1Password/onepassword"
-      version = "~> 2.0"
+      source  = "1password/onepassword"
+      version = "3.3.1"
     }
   }
 }
