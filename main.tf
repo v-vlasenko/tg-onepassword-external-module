@@ -8,5 +8,5 @@ terraform {
 }
 
 data "onepassword_vault" "repro" {
-  name = "staging"
+  name = "Personal"
 }
