@@ -8,5 +8,5 @@ terraform {
 }
 
 data "onepassword_vault" "repro" {
-  name = "scalrcore-39086-repro"
+  name = "staging"
 }
